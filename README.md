@@ -2,7 +2,7 @@
 
 # Hi <img src="https://github.com/AbdullahAbdulkhaleq/Icons/blob/main/gif/Hi.gif" alt="👋" width="30"/> I'm Abdullah Abdulkhaleq
 
-### Software Engineer | Focus on concepts
+### Software Engineer | Focus on concepts | btw 💙@golang
 
 ![Profile views](https://komarev.com/ghpvc/?username=AbdullahNamespace&label=Profile%20views&color=0e75b6&style=flat-square)
 ![GitHub Followers](https://img.shields.io/github/followers/AbdullahNamespace?style=social)
@@ -13,7 +13,7 @@
 
 ## About Me
 
-As a recent Software Engineering graduate from Sana'a University (Class of 2025), I have a deep love for technology and innovation. Currently, I am channeling this passion into launching my own startup. My focus is on building **scalable systems** that solve real-world problems through clean, efficient code, constantly driven to expand my technical expertise and tackle challenging problems.
+I have a deep love for technology and innovation. Currently, I am channeling this passion into launching my own startup. My focus is on building scalable systems that solve real-world problems through clean, efficient code, constantly driven to expand my technical expertise and tackle challenging problems.
 
 ---
 
