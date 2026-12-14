@@ -2,7 +2,7 @@
 
 # Hi <img src="https://github.com/AbdullahAbdulkhaleq/Icons/blob/main/gif/Hi.gif" alt="👋" width="30"/> I'm Abdullah Abdulkhaleq
 
-### Software Engineer | Focus on concepts | btw 💙@golang
+### Software Engineer | Focus on concepts | btw 💙golang
 
 ![Profile views](https://komarev.com/ghpvc/?username=AbdullahNamespace&label=Profile%20views&color=0e75b6&style=flat-square)
 ![GitHub Followers](https://img.shields.io/github/followers/AbdullahNamespace?style=social)
